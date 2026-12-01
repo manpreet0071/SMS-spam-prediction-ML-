@@ -1,4 +1,12 @@
+<<<<<<< HEAD
 streamlit>=1.53,<2
 nltk>=3.9,<4
 numpy>=1.26,<3
 scikit-learn>=1.7,<2
+=======
+streamlit
+scikit-learn
+xgboost
+pandas
+numpy
+>>>>>>> 0aa4915ebda35d039f49772b78aff9125be5a91b
